@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CalFast</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <header>
+    <h1>🥗 CalFast</h1>
+    <p>Personalized Calorie, Macro & Fasting Tracker</p>
+  </header>
+
+  <main>
+    <!-- Add Meal Section -->
+    <section id="add-meal">
+      <h2>Add Meal</h2>
+      <input type="text" id="meal-name" placeholder="Meal name (e.g., roti, paneer sabji)" />
+      <input type="number" id="meal-qty" placeholder="Quantity" />
+      <input type="time" id="meal-time" />
+      <button id="add-meal-btn">Add</button>
+    </section>
+
+    <!-- Daily Summary -->
+    <section id="daily-summary">
+      <h2>Today’s Summary</h2>
+      <div id="totals">
+        <p>Calories: <span id="calories-total">0</span> / <span id="calories-goal">1800</span></p>
+        <p>Protein: <span id="protein-total">0</span> g</p>
+        <p>Carbs: <span id="carbs-total">0</span> g</p>
+        <p>Fat: <span id="fat-total">0</span> g</p>
+      </div>
+      <ul id="meals-list"></ul>
+    </section>
+
+    <!-- Fasting Section -->
+    <section id="fasting">
+      <h2>Intermittent Fasting</h2>
+      <p>Current Fast: <span id="fasting-timer">00:00</span> hrs</p>
+      <button id="start-fast-btn">Start Fast</button>
+      <button id="end-fast-btn">End Fast</button>
+      <p>Last Fast: <span id="last-fast">0</span> hrs</p>
+      <p>Goal: <span id="fasting-goal">16</span> hrs</p>
+    </section>
+
+    <!-- Weekly Charts -->
+    <section id="charts">
+      <h2>Weekly Trends</h2>
+      <canvas id="calorieChart"></canvas>
+      <canvas id="macroChart"></canvas>
+      <canvas id="fastChart"></canvas>
+    </section>
+
+    <!-- Recommendations -->
+    <section id="coach">
+      <h2>Coach Recommendations</h2>
+      <ul id="recommendations"></ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>CalFast v3 – Your personalized fasting & nutrition coach</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
